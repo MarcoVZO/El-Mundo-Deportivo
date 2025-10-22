@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página de Deportes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🏆 Página de Deportes</h1>
+    <p>Explora noticias, eventos y curiosidades del mundo deportivo.</p>
+  </header>
+
+  <nav>
+    <button onclick="filtrar('todos')">Todos</button>
+    <button onclick="filtrar('futbol')">Fútbol</button>
+    <button onclick="filtrar('baloncesto')">Baloncesto</button>
+    <button onclick="filtrar('tenis')">Tenis</button>
+  </nav>
+
+  <main id="contenedor"></main>
+
+  <footer>
+    <p>Hecho con ❤️ por un fan del deporte</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
